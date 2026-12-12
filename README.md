@@ -43,7 +43,7 @@ The site uses `hwaqas1146@gmail.com` as a placeholder email address. You must re
 
 **Files to update:**
 
-1. **`index.html`** — Find and replace all instances of `hello@YOUR-DOMAIN.com`:
+1. **`index.html`** — Find and replace all instances of `hwaqas1146@gmail.com`:
    - The contact section mailto link
    - The footer email link
 
@@ -55,7 +55,7 @@ The site uses `hwaqas1146@gmail.com` as a placeholder email address. You must re
 ```bash
 # From the project root, replace the placeholder in all files:
 # Linux/Mac:
-sed -i 's/hello@YOUR-DOMAIN.com/you@yourdomain.com/g' index.html script.js
+sed -i 'hwaqas1146@gmail.com/g' index.html script.js
 
 # Or manually open each file and do a find-and-replace for:
 #   hwaqas1146@gmail.com
