@@ -39,7 +39,7 @@ The contact form **does not store submissions**. It works by opening the user's 
 
 ### Replacing the Placeholder Email
 
-The site uses `hello@YOUR-DOMAIN.com` as a placeholder email address. You must replace this with your actual email domain before going live.
+The site uses `hwaqas1146@gmail.com` as a placeholder email address. You must replace this with your actual email domain before going live.
 
 **Files to update:**
 
@@ -47,7 +47,7 @@ The site uses `hello@YOUR-DOMAIN.com` as a placeholder email address. You must r
    - The contact section mailto link
    - The footer email link
 
-2. **`script.js`** — Find and replace `hello@YOUR-DOMAIN.com`:
+2. **`script.js`** — Find and replace `hwaqas1146@gmail.com`:
    - The mailto link constructed in the `initContactForm()` function
 
 **Steps:**
@@ -58,7 +58,7 @@ The site uses `hello@YOUR-DOMAIN.com` as a placeholder email address. You must r
 sed -i 's/hello@YOUR-DOMAIN.com/you@yourdomain.com/g' index.html script.js
 
 # Or manually open each file and do a find-and-replace for:
-#   hello@YOUR-DOMAIN.com
+#   hwaqas1146@gmail.com
 # Replace with your actual email address, e.g.:
 #   info@autoscalemedia.com
 ```
@@ -77,7 +77,7 @@ sed -i 's/hello@YOUR-DOMAIN.com/you@yourdomain.com/g' index.html script.js
 ## 📖 Usage
 
 1. Clone or download this repository
-2. Replace `hello@YOUR-DOMAIN.com` with your actual email (see above)
+2. Replace `hwaqas1146@gmail.com` with your actual email (see above)
 3. Open `index.html` in a browser to preview locally
 4. To deploy via GitHub Pages:
    - Go to **Settings** → **Pages**
